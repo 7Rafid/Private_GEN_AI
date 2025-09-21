@@ -1,2 +1,2 @@
-# Private_GEN_AI
-This project aim to create each company their own private GEN Ai on the basis of their private data
+# private-tenant-llm
+Multi-tenant private LLM platform using open-source models. Company data stays secure and never leaves your infrastructure.
